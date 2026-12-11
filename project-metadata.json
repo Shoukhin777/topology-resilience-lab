@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "topology-resilience-lab",
+  "title": "Topology Resilience Lab",
+  "summary": "Compare shortest network paths before and after hypothetical link, node or failure-domain outages.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py topology.json",
+    "inputs": "Undirected weighted topology and failure scenarios",
+    "outputs": "Baseline and scenario reachability and paths",
+    "documentation": "README.md",
+    "limitations": "No capacity, routing convergence, or real connectivity validation."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "graph-algorithms",
+    "network-planning",
+    "network-topology",
+    "python",
+    "resilience",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#GraphAlgorithms",
+    "#NetworkPlanning",
+    "#NetworkTopology",
+    "#Python",
+    "#Resilience",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Compare shortest network paths before and after hypothetical link, node or failure-domain outages. Inputs: Undirected weighted topology and failure scenarios. Outputs: Baseline and scenario reachability and paths. Limits: No capacity, routing convergence, or real connectivity validation.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

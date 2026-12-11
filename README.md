@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Compare shortest network paths before and after hypothetical link, node or failure-domain outages.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Undirected weighted topology and failure scenarios |
+| Output | Baseline and scenario reachability and paths |
+| Limits | No capacity, routing convergence, or real connectivity validation. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py topology.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#GraphAlgorithms #NetworkPlanning #NetworkTopology #Python #Resilience #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Compare shortest network paths under modeled link, node and failure-domain outages.
 
 ## Usage (Python 3.10+)

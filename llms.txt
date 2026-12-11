@@ -1,0 +1,28 @@
+# Topology Resilience Lab
+
+> Compare shortest network paths before and after hypothetical link, node or failure-domain outages.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Undirected weighted topology and failure scenarios
+- Outputs: Baseline and scenario reachability and paths
+- Example: `python tool.py topology.json`
+- Limitations: No capacity, routing convergence, or real connectivity validation.
+- Topics: graph-algorithms, network-planning, network-topology, python, resilience, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
